@@ -44,12 +44,11 @@
 
     <div class="bg-white dark:bg-neutral-800 border border-[var(--color-border-color)] shadow-[0_0_20px_rgba(0,0,0,0.15)] rounded-2xl overflow-hidden transition-colors duration-300">
 
-      @if (bourse.image) {
-        <img 
-          [src]="bourse.image"
-          [alt]="bourse.title"
-          class="w-full h-56 object-cover" />
-      }
+      <img
+        [src]="bourse.image || scholarshipImageFallback"
+        [alt]="bourse.title"
+        (error)="onImageError($event)"
+        class="w-full h-56 object-cover" />
 
 
       <div class="p-6">

@@ -5,6 +5,10 @@ import { FundingType, Scholarship } from '../../../features/scholarships/scholar
 import { AuthService } from '../../../core/auth/auth.service';
 import { AsyncPipe } from '@angular/common';
 import { take } from 'rxjs/operators';
+import {
+  SCHOLARSHIP_IMAGE_FALLBACK,
+  setScholarshipImageFallback,
+} from '../../utils/scholarship-image-fallback';
 
 
 
@@ -22,6 +26,8 @@ export class ScholarshipCard {
   estFavori = input(false);
 
   toggleFavori = output<string>();
+  readonly scholarshipImageFallback = SCHOLARSHIP_IMAGE_FALLBACK;
+  readonly onImageError = setScholarshipImageFallback;
 
 
 
