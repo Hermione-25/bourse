@@ -6,10 +6,6 @@ import { DatePipe, Location } from '@angular/common';
 import { ChatService } from '../../../features/utilisateurs/chat/chat.service';
 import { AuthService } from '../../../core/auth/auth.service';
 import { take } from 'rxjs';
-import {
-  SCHOLARSHIP_IMAGE_FALLBACK,
-  setScholarshipImageFallback,
-} from '../../utils/scholarship-image-fallback';
 
 
 @Component({
@@ -27,8 +23,6 @@ export class ScholarshipDetailComponent implements OnInit {
   private authService = inject(AuthService);
 
   FundingType = FundingType;
-  readonly scholarshipImageFallback = SCHOLARSHIP_IMAGE_FALLBACK;
-  readonly onImageError = setScholarshipImageFallback;
 
   scholarship = signal<Scholarship | null>(null);
   chargement = signal(true);
