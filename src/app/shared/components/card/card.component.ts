@@ -5,13 +5,14 @@ import { FundingType, Scholarship } from '../../../features/scholarships/scholar
 import { AuthService } from '../../../core/auth/auth.service';
 import { AsyncPipe } from '@angular/common';
 import { take } from 'rxjs/operators';
+import { ScholarshipImageComponent } from '../scholarship-image/scholarship-image.component';
 
 
 
 @Component({
   selector: 'app-card',
   standalone: true,
-  imports: [CommonModule, RouterLink, AsyncPipe],
+  imports: [CommonModule, RouterLink, AsyncPipe, ScholarshipImageComponent],
   templateUrl: './card.component.html'
 })
 export class ScholarshipCard {

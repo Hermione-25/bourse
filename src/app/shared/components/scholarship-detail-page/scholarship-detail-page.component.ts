@@ -6,12 +6,13 @@ import { DatePipe, Location } from '@angular/common';
 import { ChatService } from '../../../features/utilisateurs/chat/chat.service';
 import { AuthService } from '../../../core/auth/auth.service';
 import { take } from 'rxjs';
+import { ScholarshipImageComponent } from '../scholarship-image/scholarship-image.component';
 
 
 @Component({
   selector: 'app-scholarship-detail',
   standalone: true,
-  imports: [DatePipe],
+  imports: [DatePipe, ScholarshipImageComponent],
   templateUrl: './scholarship-detail-page.component.html',
   styleUrl: './scholarship-detail-page.component.css',
 })
